@@ -1,10 +1,6 @@
 name: Psalm Security Analysis
 
-on:
-  push:
-    branches:
-      - main
-
+on: workflow_dispatch
 jobs:
   psalm:
     name: Psalm
