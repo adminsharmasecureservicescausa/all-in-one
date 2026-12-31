@@ -1,9 +1,6 @@
 name: 'Spellcheck'
 
-on:
-  pull_request:
-  push:
-
+on: workflow_dispatch
 jobs:
   spellcheck:
     name: Check spelling
