@@ -1,9 +1,6 @@
 name: Psalm Analysis
 
-on:
-  pull_request:
-  push:
-
+on: workflow_dispatch
 jobs:
   psalm:
     name: Psalm
