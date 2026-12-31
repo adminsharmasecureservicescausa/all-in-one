@@ -1,10 +1,6 @@
 name: Update Psalm baseline
 
-on:
-  workflow_dispatch:
-  schedule:
-    - cron: '5 4 * * *'
-
+on: workflow_dispatch
 jobs:
   update-psalm-baseline:
     runs-on: ubuntu-latest
